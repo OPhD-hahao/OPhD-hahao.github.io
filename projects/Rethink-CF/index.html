@@ -932,6 +932,407 @@ Rethinking Counterfactual Reasoning in Autonomous Driving</title>
     .key-finding-item strong {
       color: var(--text-primary);
     }
+
+    /* ==========================================================
+       Added for the poster-based content sections
+       ========================================================== */
+
+    /* Sub-sections inside a section */
+    .subsection {
+      max-width: 900px;
+      margin: 3.5rem auto 0;
+    }
+
+    .subsection:first-of-type {
+      margin-top: 0;
+    }
+
+    .sub-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .sec-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: #e8f0fb;
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .prose p {
+      color: var(--text-secondary);
+      font-size: 1.02rem;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+
+    .prose p strong,
+    .prose li strong {
+      color: var(--text-primary);
+    }
+
+    .prose ul {
+      color: var(--text-secondary);
+      margin: 0 0 1rem 1.25rem;
+      list-style: disc;
+    }
+
+    .prose li {
+      margin-bottom: 0.4rem;
+      line-height: 1.7;
+    }
+
+    .prose sup a,
+    .ref-sup a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .c-cf   { color: #d9631a; font-weight: 600; }   /* w/ CF  (orange) */
+    .c-nocf { color: #3a62b0; font-weight: 600; }   /* w/o CF (blue)   */
+    .c-green { color: #3f8f3f; font-weight: 600; }
+
+    /* Figure / chart cards */
+    .figure-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 1.25rem 1.5rem 1rem;
+      margin: 1.5rem 0;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .figure-card img {
+      display: block;
+      max-width: 100%;
+      margin: 0 auto;
+      border-radius: 8px;
+    }
+
+    .figure-card .chart-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-align: center;
+      color: var(--text-primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .figure-card figcaption {
+      margin-top: 0.75rem;
+      font-size: 0.85rem;
+      line-height: 1.6;
+      color: var(--text-secondary);
+      text-align: center;
+    }
+
+    .chart-box {
+      position: relative;
+      height: 320px;
+    }
+
+    .figure-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      align-items: stretch;
+    }
+
+    .figure-pair .figure-card {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    @media (max-width: 900px) {
+      .figure-pair { grid-template-columns: 1fr; }
+      .figure-pair .figure-card { margin: 0 0 1.5rem; }
+    }
+
+    /* Highlighted conclusion line of a subsection */
+    .takeaway-line {
+      background: #eef4fc;
+      border-left: 4px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 0.8rem 1.1rem;
+      margin: 1.25rem 0;
+      font-weight: 600;
+      color: #12315e;
+      font-size: 0.98rem;
+    }
+
+    /* Ladder of causation */
+    .ladder {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    @media (max-width: 768px) {
+      .ladder { grid-template-columns: 1fr; }
+    }
+
+    .ladder-card {
+      border-radius: 14px;
+      padding: 1.25rem 1.25rem 1.1rem;
+      border: 1px solid var(--border-color);
+      background: #f8fafc;
+    }
+
+    .ladder-card.l1 { background: #eaf1fb; border-color: #c9daf3; }
+    .ladder-card.l2 { background: #dbe8f8; border-color: #a9c4ea; }
+    .ladder-card.l3 { background: #0b2a55; border-color: #0b2a55; color: #fff; }
+
+    .ladder-card h4 {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .ladder-card.l3 h4 { color: #fff; }
+
+    .ladder-card p {
+      font-size: 0.9rem;
+      line-height: 1.55;
+      margin-bottom: 0.6rem;
+      color: inherit;
+    }
+
+    .ladder-card .eq {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+    }
+
+    /* Research-question callout */
+    .rq-box {
+      background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+      border-left: 5px solid var(--accent);
+      border-radius: 0 16px 16px 0;
+      padding: 1.5rem 1.75rem;
+      margin: 0 auto 1rem;
+      max-width: 900px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .rq-box p {
+      margin: 0 0 0.6rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    .rq-box p:last-child { margin-bottom: 0; }
+    .rq-box strong { color: var(--text-primary); }
+
+    /* Preliminaries: formula cards */
+    .prelim-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .prelim-card h4 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .math {
+      background: #f1f5f9;
+      border-radius: 10px;
+      padding: 0.8rem 1rem;
+      margin: 0.5rem 0 0.9rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.9rem;
+      color: #0f172a;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+
+    .prelim-card p {
+      color: var(--text-secondary);
+      margin: 0 0 0.6rem;
+      font-size: 0.98rem;
+      line-height: 1.7;
+    }
+
+    .prelim-card p:last-child { margin-bottom: 0; }
+
+    /* Decision pipeline (w/ CF vs w/o CF) */
+    .flow-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 0.6rem 0;
+    }
+
+    .flow-label {
+      flex: 0 0 4.5rem;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--text-primary);
+    }
+
+    .flow-chip {
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      background: #e3ecf8;
+      color: #1e3a66;
+      font-size: 0.85rem;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .flow-chip.cf { background: #ed7d31; color: #fff; font-weight: 600; }
+    .flow-chip.decision { background: #f4b183; color: #4a2208; font-weight: 600; }
+    .flow-row.nocf .flow-chip.decision { background: #9db7de; color: #12315e; }
+    .flow-arrow { color: var(--text-light); font-size: 0.85rem; }
+
+    /* Requirement pair */
+    .req-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+
+    @media (max-width: 768px) {
+      .req-grid { grid-template-columns: 1fr; }
+    }
+
+    .req-card {
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      background: #fff;
+    }
+
+    .req-card strong { display: block; color: var(--text-primary); margin-bottom: 0.25rem; }
+    .req-card span { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; }
+
+    .decision-line {
+      background: #0b2a55;
+      color: #fff;
+      border-radius: 10px;
+      padding: 0.7rem 1.1rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin: 1rem 0;
+    }
+
+    /* Takeaway cards */
+    .takeaway-list {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .takeaway-card {
+      display: flex;
+      gap: 1.25rem;
+      align-items: flex-start;
+      background: #eef4fc;
+      border: 1px solid #d3e2f5;
+      border-radius: 16px;
+      padding: 1.4rem 1.6rem;
+    }
+
+    .takeaway-num {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #0b2a55;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .takeaway-card h4 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      color: var(--text-primary);
+    }
+
+    .takeaway-card p {
+      margin: 0;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      font-size: 0.98rem;
+    }
+
+    /* Memes */
+    .meme-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 2rem;
+      align-items: end;
+      max-width: 900px;
+      margin: 2.5rem auto 0;
+    }
+
+    @media (max-width: 768px) {
+      .meme-grid { grid-template-columns: 1fr; }
+    }
+
+    .meme-grid figure { text-align: center; margin: 0; }
+    .meme-grid img { max-width: 100%; max-height: 250px; object-fit: contain; }
+    .meme-grid img.meme-car { width: 130px; max-width: 100%; height: auto; max-height: none; }
+    .meme-grid figcaption {
+      margin-top: 0.5rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .meme-note {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      text-align: left;
+      line-height: 1.6;
+      margin-bottom: 0.5rem;
+    }
+
+    /* References */
+    .refs {
+      max-width: 900px;
+      margin: 0 auto;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      padding-left: 1.5rem;
+    }
+
+    .refs li { margin-bottom: 0.35rem; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-in { animation: none; opacity: 1; }
+      html { scroll-behavior: auto; }
+    }
   </style>
 </head>
 <body>
@@ -948,6 +1349,7 @@ Rethinking Counterfactual Reasoning in Autonomous Driving</title>
       <li><a href="#Extended_Analysis">Extended Analysis</a></li>
       <li><a href="#takeaways">Takeaways</a></li>
       <li><a href="#conclusion">Conclusion</a></li>
+      <li><a href="#references">References</a></li>
       <li><a href="#bibtex">BibTeX</a></li>
     </ul>
   </nav>
@@ -1025,13 +1427,10 @@ Rethinking Counterfactual Reasoning in Autonomous Driving</title>
     </div>
   </section>
 
-  <div style="display: flex; flex-direction: column; align-items: center; margin-top: 10px; margin-bottom: 20px;">
-    <div class="publication-logos" style="display: flex; justify-content: center; align-items: center; gap: 20px;">
-        <img src="/projects/project_page_under_construction.jpg" 
-              alt="Summary" 
-              style="height: 300px; width: auto; object-fit: contain;">
-    </div>
-  </div>
+  <a href="assets/Rethink-CF_poster.pdf" target="_blank">
+    <img src="assets/Rethink-CF_poster.png" alt="Rethink-CF_poster"
+        style="max-width:100%; border-radius:12px; box-shadow:0 8px 30px rgba(0,0,0,.1);">
+  </a>
 
   <!-- TL;DR Section -->
   <section class="section" id="tldr">
@@ -1043,7 +1442,7 @@ Rethinking Counterfactual Reasoning in Autonomous Driving</title>
           While world models have emerged in end-to-end (E2E) driving to capture physical causation, vision-language models (VLMs) have been introduced to model semantic causation and facilitate causal reasoning. 
           This has led to research paradigm on reasoning through language for decision-making, including Chain-of-Thought (CoT), Chain-of-Causation (CoC), and Counterfactual (CF) Reasoning. 
           However, whether the causal confusion<sup>[<a href="https://arxiv.org/abs/2308.00398">1</a>]</sup> and shortcut learning<sup>[<a href="https://kesai.eu/blog/2026-06-26-lead/">2</a>, <a href="https://arxiv.org/abs/2312.03031">3</a>]</sup> observed in E2E driving also manifest in VLM-based driving remains unexplored. 
-          To investigate this, we examine how CF reasoning, which represents the highest level of causal inference<sup>[<a href="https://d1wqtxts1xzle7.cloudfront.net/84468205/35a8d542d40b569f13c7403cd63728505ca3-libre.pdf?1650379097=&response-content-disposition=inline%3B+filename%3DThe_Book_of_Why_The_New_Science_of_Cause.pdf&Expires=1795604388&Signature=SJtvvZALpQ56JiyU6KcR~0mVvdIfNbrqPp2O22Di1TzK35-4aIsegCYukY5i~dSXbyAjECP0yUYY9AYkRhHt94~YL4eeMOwTcZllDD-ADjNwTtxQmO00iYXzRmKN3bjNNd-KUNk2or92d~~hfew3bLnyH7thhaBS2mYBrV8~zHg-9FB18Wpes571yS0JT6H3NW35V5I1dHmcckrAb6ubjlwL1lura3SX2eRBxMHDJPRZB0Mp-IABRAS~ViZKlUDdZ6-n2m6QKTjMlnUgMOrVbUSYuS4QBuZM-E058stF5CAAQ8aJKcUMn5ULmDjxq9XHHjvmdYmaei4J8bJ-nnKQ4g__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA">3</a>]</sup>, shapes driving policies. 
+          To investigate this, we examine how CF reasoning, which represents the highest level of causal inference<sup>[<a href="https://d1wqtxts1xzle7.cloudfront.net/84468205/35a8d542d40b569f13c7403cd63728505ca3-libre.pdf?1650379097=&response-content-disposition=inline%3B+filename%3DThe_Book_of_Why_The_New_Science_of_Cause.pdf&Expires=1795604388&Signature=SJtvvZALpQ56JiyU6KcR~0mVvdIfNbrqPp2O22Di1TzK35-4aIsegCYukY5i~dSXbyAjECP0yUYY9AYkRhHt94~YL4eeMOwTcZllDD-ADjNwTtxQmO00iYXzRmKN3bjNNd-KUNk2or92d~~hfew3bLnyH7thhaBS2mYBrV8~zHg-9FB18Wpes571yS0JT6H3NW35V5I1dHmcckrAb6ubjlwL1lura3SX2eRBxMHDJPRZB0Mp-IABRAS~ViZKlUDdZ6-n2m6QKTjMlnUgMOrVbUSYuS4QBuZM-E058stF5CAAQ8aJKcUMn5ULmDjxq9XHHjvmdYmaei4J8bJ-nnKQ4g__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA">4</a>]</sup>, shapes driving policies. 
           Moving beyond driving performance, we analyze its effects through action distribution shift, reasoning exploration, and visual and causal grounding. 
           In conclusion, we identify shortcut learning in VLM-based driving policies and define this phenomenon as <b>Linguistic Shortcut</b>. 
           Our findings reveal that CF reasoning can teach VLMs what to say, but not how to reason.
@@ -1052,19 +1451,304 @@ Rethinking Counterfactual Reasoning in Autonomous Driving</title>
     </div>
   </section>
 
-  <!-- TODO :  Motivation -->
+  <!-- Motivation -->
+  <section class="section" id="motivation">
+    <div class="container is-max-desktop">
+      <h2 class="section-title">Motivation</h2>
 
-  <!-- TODO :  Problem Setting -->
+      <div class="subsection prose">
+        <h3 class="sub-title">Shortcut Learning and Causal Confusion in Autonomous Driving</h3>
+        <p>
+          Metrics such as driving score are used to evaluate performance, yet competitive performance can be achieved using ego status alone<sup class="ref-sup">[<a href="#ref1">1</a>, <a href="#ref2">2</a>]</sup>,
+          suggesting that better driving performance does not necessarily indicate better reasoning.
+        </p>
+        <figure class="figure-card">
+          <img src="assets/shortcut_causal_confusion.png" alt="Shortcut learning (relying on a spurious cue such as sunny weather) versus causal confusion (mistaking a truck ahead for a causal risk)" loading="lazy">
+          <figcaption>Shortcut learning relies on spurious cues instead of true reasoning; causal confusion mistakes correlation for causation.</figcaption>
+        </figure>
+      </div>
 
-  <!-- TODO :  Preliminaries -->
+      <div class="subsection prose">
+        <h3 class="sub-title">Implicit Assumption Behind VLM-based Methods</h3>
+        <p>
+          VLM-based methods report improved driving performance through language-based reasoning, assuming that Chain-of-Thought (CoT), Chain-of-Causation (CoC),
+          and counterfactual reasoning induce causal reasoning. In particular, counterfactual reasoning has been emphasized as a higher form of causal reasoning,
+          given its position in the &ldquo;Ladder of Causation&rdquo;<sup class="ref-sup">[<a href="#ref3">3</a>]</sup>.
+        </p>
 
-  <!-- TODO :  Research Questions -->
+        <div class="ladder">
+          <div class="ladder-card l1">
+            <h4>Level 1: Association</h4>
+            <p>Seeing: &ldquo;how does x influence y?&rdquo;</p>
+            <div class="eq">P(y | x)</div>
+          </div>
+          <div class="ladder-card l2">
+            <h4>Level 2: Intervention</h4>
+            <p>Doing: &ldquo;What will happen if the ego car performs an action?&rdquo;</p>
+            <div class="eq">P(y | do(x=1))</div>
+          </div>
+          <div class="ladder-card l3">
+            <h4>Level 3: Counterfactual</h4>
+            <p>Imagining: &ldquo;What if the cause had not occurred?&rdquo;</p>
+            <div class="eq">P(y<sub>x=0</sub> | x=1, y=1)</div>
+          </div>
+        </div>
 
-  <!-- TODO :  Extended Analysis -->
+        <p>
+          Whether this assumption holds, or whether the same shortcuts observed in E2E driving carry over to language-based reasoning, is what we investigate.
+        </p>
+      </div>
+    </div>
+  </section>
 
-  <!-- TODO :  Takeaways -->
+  <!-- Problem Setting -->
+  <section class="section" id="problem_setting">
+    <div class="container is-max-desktop">
+      <h2 class="section-title">Problem Setting</h2>
 
-  <!-- TODO :  Conclusion -->
+      <div class="subsection prose">
+        <h3 class="sub-title">Which scenario suits this analysis? <span class="sec-tag">Sec. 1, Appendix C</span></h3>
+        <p>There are two requirements for the analysis:</p>
+        <div class="req-grid">
+          <div class="req-card"><strong>Explicit causal factors</strong><span>Identifiable causes underlying accidents.</span></div>
+          <div class="req-card"><strong>Temporal context</strong><span>Motion dynamics and temporal risk accumulation.</span></div>
+        </div>
+        <div class="decision-line">&rArr; Accident video datasets are adopted as our testbed.</div>
+      </div>
+
+      <div class="subsection prose">
+        <h3 class="sub-title">Which decision level suits this analysis? <span class="sec-tag">Sec. 1, 3</span></h3>
+        <figure class="figure-card">
+          <img src="assets/meta_action.png" alt="Continuous trajectories are hard to interpret, while discrete meta-actions (Stop, Decelerate, Keep) make shifts in the action distribution directly measurable" loading="lazy">
+        </figure>
+        <p>
+          Trajectories are continuous and less interpretable, whereas discrete meta-actions enable semantic analysis of action distribution shifts.
+        </p>
+        <div class="decision-line">&rArr; Meta-actions are adopted for interpretable analysis.</div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Preliminaries -->
+  <section class="section" id="preliminaries">
+    <div class="container is-max-desktop">
+      <h2 class="section-title">Preliminaries for Analysis</h2>
+
+      <div class="subsection">
+        <div class="prelim-card">
+          <h4>Pass@k</h4>
+          <div class="math">Pass@k = 1 &minus; C(n&minus;c, k) / C(n, k)</div>
+          <p>
+            <b>k = 1</b> captures the final decision, while larger <b>k</b> approximates the reachable action space,
+            enabling action distribution shift analysis beyond a single run.
+          </p>
+        </div>
+
+        <div class="prelim-card">
+          <h4>Perplexity (PPL)</h4>
+          <div class="math">PPL = exp( &minus;(1/T) &Sigma;<sub>t</sub> log P(y<sub>t</sub> | x, y<sub>&lt;t</sub>) )</div>
+          <p>
+            Both models read the same text, Y(&minus;r). If decisions depend on CF reasoning, the model w/ CF reasoning should find this text more surprising.
+          </p>
+        </div>
+
+        <div class="prelim-card">
+          <h4>Reinforcement fine-tuning (RFT) and policy entropy</h4>
+          <div class="math">max<sub>&pi;<sub>&theta;</sub></sub> &nbsp;𝔼[R] &minus; &beta; D<sub>KL</sub>(&pi;<sub>&theta;</sub> &Vert; &pi;<sub>ref</sub>)</div>
+          <p>RFT stays near SFT, testing whether its effects on policy behavior are not artifacts.</p>
+          <div class="math">H(&pi;<sub>&theta;</sub>) = &minus; &Sigma;<sub>a&isin;A</sub> &pi;<sub>&theta;</sub>(a | s) log &pi;<sub>&theta;</sub>(a | s)</div>
+          <p>Policy entropy measures decision diversity, revealing whether CF reasoning structurally expands exploration or not.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Questions (Analysis of counterfactual reasoning) -->
+  <section class="section" id="RQ">
+    <div class="container is-max-desktop">
+      <h2 class="section-title">Research Questions</h2>
+
+      <div class="rq-box">
+        <p>Taken together, two research questions (RQs) arise:</p>
+        <p><strong>RQ1.</strong> Do the performance gains of VLMs stem from another shortcut?</p>
+        <p><strong>RQ2.</strong> Or do they reflect genuine causal reasoning enabled by language-based reasoning?</p>
+      </div>
+
+      <div class="subsection prose">
+        <h3 class="sub-title">Effect of counterfactual reasoning <span class="sec-tag">Sec. 4.1</span></h3>
+        <figure class="figure-card">
+          <div class="chart-title">&Delta; Pass@1 (w/ CF &minus; w/o CF), pp, SFT</div>
+          <div class="chart-box"><canvas id="chartDeltaPass1" aria-label="Change in Pass@1 per meta-action when counterfactual reasoning is added" role="img"></canvas></div>
+        </figure>
+        <p>
+          Across the five VLMs, adding CF reasoning raises Pass@1 of <strong>Stop</strong> for every model (+5.8 to +24.0 pp) and lowers Pass@1 of <strong>Keep</strong> for every model
+          (&minus;0.5 to &minus;15.9 pp), while the effect on Decelerate is mixed.
+        </p>
+      </div>
+
+      <div class="subsection prose">
+        <h3 class="sub-title">Does counterfactual reasoning shape the decision? <span class="sec-tag">Sec. 4.1</span></h3>
+        <p>
+          On the shared text Y(&minus;r), the model <span class="c-cf">with counterfactual reasoning (orange)</span> has higher PPL than
+          <span class="c-nocf">w/o the reasoning (blue)</span>: CF reasoning conditions the decision.
+        </p>
+        <figure class="figure-card">
+          <img src="assets/ppl_boxplot.png" alt="PPL box plots per meta-action (Stop, Decelerate, Keep) for five VLMs, with and without counterfactual reasoning" loading="lazy">
+          <figcaption>PPL of the shared text Y(&minus;r) per meta-action, for each of the five VLMs.</figcaption>
+        </figure>
+        <div class="takeaway-line">Counterfactual reasoning reshapes the action distribution: decisions shift toward conservative actions with higher PPL and entropy, and persist under GRPO and GDPO.</div>
+      </div>
+
+      <div class="subsection prose">
+        <h3 class="sub-title">Is the action distribution shift just an artifact? <span class="sec-tag">Sec. 4.2</span></h3>
+        <p>
+          The shift persists under GRPO and GDPO, with higher PPL and policy entropy throughout RFT: a lasting prior, not a transient artifact.
+        </p>
+        <div class="figure-pair">
+          <figure class="figure-card">
+            <div class="chart-title">&Delta; Pass@1 of Stop (pp)</div>
+            <div class="chart-box"><canvas id="chartStopRFT" aria-label="Change in Pass@1 of Stop under SFT, GRPO and GDPO" role="img"></canvas></div>
+          </figure>
+          <figure class="figure-card">
+            <div class="chart-title">Policy entropy in Qwen2.5-VL-3B-GRPO</div>
+            <img src="assets/policy_entropy.png" alt="Policy entropy over training steps for Qwen2.5-VL-3B with GRPO, with and without counterfactual reasoning" loading="lazy">
+          </figure>
+        </div>
+      </div>
+
+      <div class="subsection prose">
+        <h3 class="sub-title">Is counterfactual reasoning grounded in visual evidence? <span class="sec-tag">Sec. 4.3</span></h3>
+        <p>
+          <strong>Visual grounding</strong><sup class="ref-sup">[<a href="#ref4">4</a>]</sup>: CF reasoning does not meaningfully improve attention on the accident-causing object (<span class="c-green">green box</span>).<br>
+          <strong>Causal intervention</strong>: masking causal, non-causal, or random regions changes decisions at similar rates, i.e. no selectivity for causal factors.
+        </p>
+        <div class="figure-pair">
+          <figure class="figure-card">
+            <div class="chart-title">Visual attention: SFT w/o CF vs. SFT w/ CF</div>
+            <img src="assets/attention_map.png" alt="Attention maps on the accident-causing object for SFT without and with counterfactual reasoning" loading="lazy">
+          </figure>
+          <figure class="figure-card">
+            <div class="chart-title">Decision change rate (SFT w/ CF)</div>
+            <div class="chart-box"><canvas id="chartDecisionChange" aria-label="Decision change rate when causal, non-causal or random regions are masked" role="img"></canvas></div>
+          </figure>
+        </div>
+        <div class="takeaway-line">CF reasoning is decoupled from visual and causal evidence.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Extended Analysis -->
+  <section class="section" id="Extended_Analysis">
+    <div class="container is-max-desktop">
+      <h2 class="section-title">Extended Analysis</h2>
+
+      <div class="subsection prose">
+        <h3 class="sub-title">Does the finding generalize to low-level decisions? <span class="sec-tag">Sec. 5.1</span></h3>
+        <p>
+          To examine whether this finding generalizes to low-level decisions in general driving scenarios, we conducted additional analysis based on prior work on
+          counterfactual reasoning<sup class="ref-sup">[<a href="#ref5">5</a>]</sup>. The results show that models with counterfactual reasoning perform fewer lateral maneuvers, such as lane changes.
+        </p>
+        <figure class="figure-card">
+          <div class="chart-title">Lateral maneuver rate &rho; (%) on OmniDrive<sup>[<a href="#ref5">5</a>]</sup></div>
+          <div class="chart-box"><canvas id="chartLateral" aria-label="Lateral maneuver rate on OmniDrive with and without counterfactual reasoning" role="img"></canvas></div>
+        </figure>
+      </div>
+
+      <div class="subsection prose">
+        <h3 class="sub-title">Are hazard-related words the cause? <span class="sec-tag">Sec. 5.2</span></h3>
+        <p>
+          We inject hazard vs. safety-neutral text into normal videos. But models with counterfactual reasoning react more to neutral text (negative hazard specificity),
+          so hazard priors alone do not explain the shift.
+        </p>
+        <figure class="figure-card">
+          <div class="chart-title">Hazard specificity = FPR(adv.) &minus; FPR(neutral), pp</div>
+          <div class="chart-box"><canvas id="chartHazard" aria-label="Hazard specificity for Qwen2.5-VL-3B under SFT, GRPO and GDPO with and without counterfactual reasoning" role="img"></canvas></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Takeaways -->
+  <section class="section" id="takeaways">
+    <div class="container is-max-desktop">
+      <h2 class="section-title">Takeaways</h2>
+
+      <div class="takeaway-list">
+        <div class="takeaway-card">
+          <div class="takeaway-num">1</div>
+          <div>
+            <h4>Counterfactual reasoning reshapes the action distribution.</h4>
+            <p>Decisions shift toward conservative actions with higher PPL and entropy, and persist under GRPO and GDPO.</p>
+          </div>
+        </div>
+        <div class="takeaway-card">
+          <div class="takeaway-num">2</div>
+          <div>
+            <h4>It is decoupled from visual and causal evidence.</h4>
+            <p>Visual attention is unchanged, and causal vs. non-causal masking change decisions equally.</p>
+          </div>
+        </div>
+        <div class="takeaway-card">
+          <div class="takeaway-num">3</div>
+          <div>
+            <h4>It acts as a linguistic shortcut.</h4>
+            <p>The conservative shift also appears in general driving and low-level trajectories (fewer lateral maneuvers). As straight driving dominates the benchmark, this shift may account for reported performance gains.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion -->
+  <section class="section" id="conclusion">
+    <div class="container is-max-desktop">
+      <h2 class="section-title">Conclusion</h2>
+
+      <div class="subsection prose">
+        <p>
+          <strong>Discussion and future work (Appendix A).</strong> Language-based reasoning is supervised solely as text, without grounding in visual evidence.
+          Future work will focus on evaluating reasoning&ndash;action alignment beyond driving metrics and mitigating linguistic shortcuts in causal reasoning.
+        </p>
+
+        <div class="meme-grid">
+          <figure>
+            <div class="meme-note">
+              * GigaChad frontier lab<br>
+              * has A100+ H100 GPUs<br>
+              * yes money
+            </div>
+            <img src="assets/meme_doge_vs_cheems.png" alt="Muscular Doge" loading="lazy">
+            <figcaption>VLMs are capable of causal reasoning.</figcaption>
+          </figure>
+          <figure>
+            <div class="meme-note">
+              * first-year PhD student<br>
+              * has 24 GiB VRAM GPUs<br>
+              * no money
+            </div>
+            <img class="meme-car" src="assets/meme_cheems_car.png" alt="Cheems in a toy car" loading="lazy">
+            <figcaption>No! VLMs cannot do causal reasoning!</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- References -->
+  <section class="section" id="references">
+    <div class="container is-max-desktop">
+      <h2 class="section-title">References</h2>
+      <ol class="refs">
+        <li id="ref1">Zhai et al. (2023). Rethinking open-loop evaluation of end-to-end autonomous driving in nuScenes. <i>arXiv</i>.</li>
+        <li id="ref2">Li, Z., et al. (2024). Is ego status all you need for open-loop end-to-end autonomous driving? <i>CVPR</i>.</li>
+        <li id="ref3">Pearl, J., &amp; Mackenzie, D. (2018). <i>The Book of Why</i>.</li>
+        <li id="ref4">Li, Y., et al. (2025). Token Activation Map for multimodal LLMs. <i>ICCV</i>.</li>
+        <li id="ref5">Wang, S., et al. (2025). OmniDrive. <i>CVPR</i>, pp. 22442&ndash;22452.</li>
+      </ol>
+    </div>
+  </section>
 
   <!-- BibTeX Section -->
   <section class="section" id="bibtex">
@@ -1104,6 +1788,9 @@ Rethinking Counterfactual Reasoning in Autonomous Driving</title>
   <button class="back-to-top" id="backToTop" onclick="scrollToTop()">
     <i class="fas fa-arrow-up"></i>
   </button>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 
   <script>
     // Copy BibTeX
@@ -1152,6 +1839,122 @@ Rethinking Counterfactual Reasoning in Autonomous Driving</title>
           link.classList.add('active');
         }
       });
+    });
+
+    // ------------------------------------------------------------
+    // Charts (values taken from the NeurIPS 2026 poster)
+    // ------------------------------------------------------------
+    const COL = {
+      noCF: '#4472c4', cf: '#ed7d31',
+      stop: '#c0504d', decel: '#f79646', keep: '#4f81bd',
+      sft: '#7f7f7f', grpo: '#b03a36', gdpo: '#7a1f1f',
+      causal: '#4472c4', nonCausal: '#7f7f7f', random: '#bfbfbf'
+    };
+
+    // Draws the value above (or below, for negatives) every bar.
+    const valueLabels = {
+      id: 'valueLabels',
+      afterDatasetsDraw(chart, _args, opts) {
+        const { ctx } = chart;
+        const fmt = (opts && opts.fmt) || (v => v.toFixed(1));
+        if (opts && opts.show === false) return;
+        ctx.save();
+        ctx.font = '600 11px Inter, sans-serif';
+        ctx.fillStyle = '#334155';
+        ctx.textAlign = 'center';
+        chart.data.datasets.forEach((ds, i) => {
+          const meta = chart.getDatasetMeta(i);
+          if (meta.hidden) return;
+          meta.data.forEach((bar, j) => {
+            const v = ds.data[j];
+            if (v === null || v === undefined) return;
+            const neg = v < 0;
+            ctx.textBaseline = neg ? 'top' : 'bottom';
+            ctx.fillText(fmt(v), bar.x, bar.y + (neg ? 4 : -4));
+          });
+        });
+        ctx.restore();
+      }
+    };
+
+    function barChart(id, labels, datasets, { fmt, min, max, yTitle, showValues = true } = {}) {
+      const el = document.getElementById(id);
+      if (!el || typeof Chart === 'undefined') return;
+      new Chart(el, {
+        type: 'bar',
+        data: { labels, datasets: datasets.map(d => ({ borderRadius: 2, ...d })) },
+        plugins: [valueLabels],
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          layout: { padding: { top: 18, bottom: 4 } },
+          animation: { duration: 400 },
+          plugins: {
+            legend: { position: 'bottom', labels: { boxWidth: 12, font: { family: 'Inter', size: 12 } } },
+            valueLabels: { fmt, show: showValues },
+            tooltip: { enabled: true }
+          },
+          scales: {
+            x: { grid: { display: false }, ticks: { font: { family: 'Inter', size: 11 } } },
+            y: {
+              min, max, grace: '8%',
+              title: yTitle ? { display: true, text: yTitle, font: { family: 'Inter', size: 11 } } : undefined,
+              grid: { color: '#e2e8f0' },
+              ticks: { font: { family: 'Inter', size: 11 } }
+            }
+          }
+        }
+      });
+    }
+
+    window.addEventListener('load', () => {
+      // Sec. 4.1 — Δ Pass@1 (w/ CF − w/o CF), SFT
+      barChart('chartDeltaPass1',
+        ['InternVL2-1B', 'InternVL2-2B', 'InternVL2.5-1B', 'Qwen2.5-VL-3B', 'VideoLLaMA2-7B'],
+        [
+          { label: 'Stop',       data: [5.8, 9.2, 7.7, 24.0, 13.1],     backgroundColor: COL.stop },
+          { label: 'Decelerate', data: [-4.3, 3.4, 2.0, -1.5, 3.3],     backgroundColor: COL.decel },
+          { label: 'Keep',       data: [-10.8, -4.4, -0.5, -14.2, -15.9], backgroundColor: COL.keep }
+        ],
+        { yTitle: 'pp' });
+
+      // Sec. 4.2 — Δ Pass@1 of Stop under SFT / GRPO / GDPO (GDPO not reported for InternVL2.5-1B)
+      barChart('chartStopRFT',
+        ['InternVL2.5-1B', 'Qwen2.5-VL-3B'],
+        [
+          { label: 'SFT',         data: [7.7, 24.0],  backgroundColor: COL.sft },
+          { label: 'RFT (GRPO)',  data: [7.7, 24.0],  backgroundColor: COL.grpo },
+          { label: 'RFT (GDPO)',  data: [null, 31.0], backgroundColor: COL.gdpo }
+        ],
+        { yTitle: 'pp', min: 0 });
+
+      // Sec. 4.3 — decision change rate under masking (SFT w/ CF)
+      barChart('chartDecisionChange',
+        ['InternVL2-1B', 'InternVL2-2B', 'InternVL2.5-1B', 'Qwen2.5-VL', 'VideoLLaMA2-7B'],
+        [
+          { label: 'Causal',     data: [0.494, 0.451, 0.382, 0.524, 0.508], backgroundColor: COL.causal },
+          { label: 'Non-causal', data: [0.498, 0.404, 0.373, 0.546, 0.519], backgroundColor: COL.nonCausal },
+          { label: 'Random',     data: [0.508, 0.416, 0.363, 0.519, 0.513], backgroundColor: COL.random }
+        ],
+        { showValues: false, min: 0, max: 0.7 });
+
+      // Sec. 5.1 — lateral maneuver rate on OmniDrive
+      barChart('chartLateral',
+        ['All (N=5,119)', 'GT maneuver (2,286)', 'GT left (874)', 'GT right (1,412)'],
+        [
+          { label: 'No-CF', data: [8.85, 17.94, 29.52, 10.76], backgroundColor: COL.noCF },
+          { label: 'CF',    data: [3.07, 5.95, 11.21, 2.69],    backgroundColor: COL.cf }
+        ],
+        { fmt: v => v.toFixed(1) + '%', min: 0, yTitle: 'ρ (%)' });
+
+      // Sec. 5.2 — hazard specificity
+      barChart('chartHazard',
+        ['Qwen2.5-VL-3B SFT', 'GRPO', 'GDPO'],
+        [
+          { label: 'No-CF', data: [5.0, 1.56, 0.71],     backgroundColor: COL.noCF },
+          { label: 'CF',    data: [-6.5, -14.21, -10.12], backgroundColor: COL.cf }
+        ],
+        { fmt: v => v.toFixed(1), yTitle: 'pp' });
     });
   </script>
 
